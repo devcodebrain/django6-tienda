@@ -1,0 +1,103 @@
+# Byte-compiled / optimized / DLL files
+pycache/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv/
+
+# Archivos de distribución / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Logs
+*.log
+
+# Archivos de base de datos SQLite
+db.sqlite3
+db.sqlite3-journal
+
+# Archivos de Django
+*.pot
+*.pyc
+.pyo
+
+# Archivos de entorno (SECRETOS ❗)
+.env
+.env.
+
+# Archivos de configuración locales
+local_settings.py
+
+# Archivos estáticos y media (si no los versionas)
+staticfiles/
+media/
+
+# Archivos de migración (opcional ❗)
+# migrations/
+# /migrations/
+# !/migrations/init.py
+
+# Archivos de sistema macOS
+.DS_Store
+
+# Archivos de VS Code
+.vscode/
+
+# Archivos de PyCharm
+.idea/
+
+# Archivos de pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Archivos de mypy
+.mypy_cache/
+
+# Archivos de celery
+celerybeat-schedule
+celerybeat.pid
+
+# Archivos de Docker
+*.pid
+*.seed
+*.pid.lock
+
+# Archivos temporales
+tmp/
+temp/
+
+# Archivos de caché
+.cache/
+
+# Archivos de logs de gunicorn
+gunicorn.log
+
+# Archivos de backup
+*.bak
+
+# Archivos de node (si usas frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
